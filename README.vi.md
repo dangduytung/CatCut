@@ -6,7 +6,7 @@
 
 **Trình dựng video miễn phí, gọn nhẹ và chạy ngay trên máy cho Windows.**
 
-[English](README.md) · **Tiếng Việt**
+[English](README.md) · **Tiếng Việt** · [Discord](https://discord.gg/RJvT4AbRSG) · [Telegram](https://t.me/CatCut_Channel)
 
 <br />
 
@@ -74,6 +74,7 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 ## Sắp ra mắt
 
 - ☁️ **Đồng bộ Google Drive.** Đăng nhập tài khoản (tùy chọn) để sao lưu và đồng bộ dự án trực tiếp lên Google Drive cá nhân của bạn.
+- 📂 **Mẫu dự án cá nhân.** Lưu bố cục dự án (intro, khung chữ, logo, bộ lọc màu...) thành mẫu để dùng lại nhanh cho các video sau.
 - 🎯 **Cắt clip bằng AI (AI Clipper).** Tự chọn những cảnh hay nhất theo hình ảnh hoặc kịch bản để dựng nhanh video ngắn và bản tóm tắt từ video dài.
 - 🧍 **Xóa nền AI & tách phông xanh.** Tách người/vật thể và phông xanh trực tiếp trên máy.
 - 🎤 **Tách giọng & khử ồn âm thanh.** Tách lời thoại khỏi nhạc nền hoặc lọc tạp âm ngay trên dòng thời gian.
@@ -103,9 +104,9 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 
 ## Tải về
 
-Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.45 MB`).
+Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
 
-- **Mã kiểm tra SHA-256:** `7ce62c9d6c83f49bebf8ee68df4c4c82e2f1b21a6e17a7b8467da94a4ddbae23`
+- **Mã kiểm tra SHA-256:** `c1a257e5c79893f236250fbaa92c9ef1c3d807e6353506763fb21ba350e9c9ce`
 - **Nền tảng:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
@@ -115,4 +116,4 @@ Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Release
 
 **Phần mềm miễn phí (Mã nguồn đóng) — Bảo lưu mọi quyền.**  
 CatCut miễn phí tải về và sử dụng. Nghiêm cấm dịch ngược, chỉnh sửa hoặc phân phối lại khi chưa được cho phép.  
-Gặp lỗi hoặc muốn góp ý tính năng? Hãy gửi tại [**GitHub Issues**](../../issues).
+Gặp lỗi hoặc muốn góp ý tính năng? Hãy gửi tại [**GitHub Issues**](../../issues), hoặc tham gia cộng đồng trên [**Discord**](https://discord.gg/RJvT4AbRSG) và [**Telegram**](https://t.me/CatCut_Channel).

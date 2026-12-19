@@ -6,7 +6,7 @@
 
 **The free, all-in-one, local-first video editor for Windows.**
 
-**English** · [Tiếng Việt](README.vi.md)
+**English** · [Tiếng Việt](README.vi.md) · [Discord](https://discord.gg/RJvT4AbRSG) · [Telegram](https://t.me/CatCut_Channel)
 
 <br />
 
@@ -74,6 +74,7 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 ## Coming Soon
 
 - ☁️ **Google Drive cloud sync.** Optional account login to back up and sync projects directly to your own Google Drive.
+- 📂 **Project templates.** Save any project layout (intros, titles, logos, color filters) as a reusable template for your next video.
 - 🎯 **AI Clipper.** Automatically pick the best moments by visuals or script to turn long videos into Shorts, highlights, and recaps.
 - 🧍 **Background removal & Chroma key.** Cut out people/objects and key green screens locally on your machine.
 - 🎤 **Voice isolation & audio cleanup.** Separate vocals from music or noise and clean up audio right on the timeline.
@@ -103,9 +104,9 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 ## Download
 
-Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.45 MB`).
+Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
 
-- **SHA-256:** `7ce62c9d6c83f49bebf8ee68df4c4c82e2f1b21a6e17a7b8467da94a4ddbae23`
+- **SHA-256:** `c1a257e5c79893f236250fbaa92c9ef1c3d807e6353506763fb21ba350e9c9ce`
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
@@ -115,4 +116,4 @@ Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**
 
 **Freeware (Closed-Source) — All Rights Reserved.**  
 CatCut is free to download and use. Redistribution, reverse engineering, or resale without permission is prohibited.  
-Found a bug or have a suggestion? Open an issue in [**GitHub Issues**](../../issues).
+Found a bug or have a suggestion? Open an issue in [**GitHub Issues**](../../issues), or join us on [**Discord**](https://discord.gg/RJvT4AbRSG) and [**Telegram**](https://t.me/CatCut_Channel).
