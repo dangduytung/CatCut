@@ -106,7 +106,7 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 
 Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
 
-- **Mã kiểm tra SHA-256:** `c1a257e5c79893f236250fbaa92c9ef1c3d807e6353506763fb21ba350e9c9ce`
+- **Mã kiểm tra SHA-256:** `48e41970c4041c463705263b2efda617d21929a34d400503b5a123005fb7c742`
 - **Nền tảng:** ✅ **Windows** (64-bit)
 
 > [!NOTE]

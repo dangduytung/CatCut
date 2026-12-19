@@ -106,7 +106,7 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
 
-- **SHA-256:** `c1a257e5c79893f236250fbaa92c9ef1c3d807e6353506763fb21ba350e9c9ce`
+- **SHA-256:** `48e41970c4041c463705263b2efda617d21929a34d400503b5a123005fb7c742`
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
