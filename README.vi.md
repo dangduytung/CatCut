@@ -85,6 +85,7 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 - 🗣️ **Đọc lời thoại trực tiếp từ chữ.** Chọn clip chữ ngay trên dòng thời gian để tạo giọng đọc đặt khớp bên dưới.
 - 🔷 **Hình khối vector.** Chèn hình tròn, mũi tên, khung nhấn mạnh hoặc tự vẽ hình kèm tùy chỉnh màu nền, viền và hoạt ảnh.
 - 🤖 **Trợ lý AI qua MCP.** Cho phép trợ lý AI (Claude, Antigravity, Cursor...) tự động cắt dựng, lồng tiếng, tạo phụ đề và xuất video.
+- 📱 **Điều khiển từ xa qua Web / Điện thoại.** Kết nối và điều khiển CatCut trên máy tính từ xa qua trình duyệt hoặc điện thoại để theo dõi xuất video, xem lại dự án và kích hoạt dựng mọi lúc mọi nơi.
 - 📈 **Đường cong tốc độ & biểu đồ Keyframe.** Chỉnh tăng/giảm tốc mượt và đồ thị chuyển động trực quan.
 - ⬇️ **Tải video mạng xã hội.** Lưu video và âm thanh đưa thẳng vào dự án.
 - 📝 **Chuyển video sang văn bản.** Tách lời thoại, kịch bản và xuất phụ đề `.srt` / `.txt` ngay trên máy.
@@ -106,7 +107,7 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 
 Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
 
-- **Mã kiểm tra SHA-256:** `48e41970c4041c463705263b2efda617d21929a34d400503b5a123005fb7c742`
+- **Mã kiểm tra SHA-256:** `02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34`
 - **Nền tảng:** ✅ **Windows** (64-bit)
 
 > [!NOTE]

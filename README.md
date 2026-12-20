@@ -85,6 +85,7 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - 🗣️ **Timeline Text-to-Speech.** Turn any text clip directly on the timeline into a voiceover placed right underneath it.
 - 🔷 **Vector shapes.** Add circles, arrows, callouts, and custom drawings with fill, stroke, and animations.
 - 🤖 **MCP AI assistant.** Let AI agents (Claude, Antigravity, Cursor) edit timelines, add voiceovers, generate captions, and export automatically.
+- 📱 **Remote control via Web / Mobile.** Connect to your desktop CatCut remotely from a browser or phone to monitor exports, review projects, and trigger edits from anywhere.
 - 📈 **Speed curves & keyframe graphs.** Visual speed ramps and smooth motion curves.
 - ⬇️ **Social media downloader.** Save videos and audio straight into your project.
 - 📝 **Video-to-text.** Local transcription and `.srt` / `.txt` script extraction.
@@ -106,7 +107,7 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
 
-- **SHA-256:** `48e41970c4041c463705263b2efda617d21929a34d400503b5a123005fb7c742`
+- **SHA-256:** `02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34`
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
