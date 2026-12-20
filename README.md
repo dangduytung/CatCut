@@ -105,14 +105,14 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 ## Download
 
-Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
+Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.1.exe` · `129.09 MB`).
 
-- **SHA-256:** `02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34`
-- **VirusTotal:** ✅ [**0 / 63 clean — View full scan report**](https://www.virustotal.com/gui/file/02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34)
+- **SHA-256:** `3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6`
+- **VirusTotal:** ✅ [**0 / 57 clean — View full scan report**](https://www.virustotal.com/gui/file/3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6)
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Windows SmartScreen:** Because v1.0.0 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified **0/63 clean** on [VirusTotal](https://www.virustotal.com/gui/file/02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34) with matching SHA-256 above).
+> **Windows SmartScreen:** Because v1.0.1 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified **0/57 clean** on [VirusTotal](https://www.virustotal.com/gui/file/3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6) with matching SHA-256 above).
 
 ## License
 

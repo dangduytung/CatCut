@@ -105,14 +105,14 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 
 ## Tải về
 
-Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
+Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.1.exe` · `129.09 MB`).
 
-- **Mã kiểm tra SHA-256:** `02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34`
-- **Kiểm tra VirusTotal:** ✅ [**0 / 63 an toàn — Xem kết quả quét trực tiếp**](https://www.virustotal.com/gui/file/02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34)
+- **Mã kiểm tra SHA-256:** `3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6`
+- **Kiểm tra VirusTotal:** ✅ [**0 / 57 an toàn — Xem kết quả quét trực tiếp**](https://www.virustotal.com/gui/file/3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6)
 - **Nền tảng:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Cảnh báo màn hình xanh Windows SmartScreen:** Do bản v1.0.0 chưa có chứng chỉ ký số trả phí, Windows có thể hiện bảng *"Windows protected your PC"* ở lần cài đầu tiên. Bạn nhấn **More info** (*Thông tin thêm*) › **Run anyway** (*Vẫn chạy*) để tiếp tục cài (bộ cài đã quét sạch **0/63** trên [VirusTotal](https://www.virustotal.com/gui/file/02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34), khớp đúng mã SHA-256 ở trên).
+> **Cảnh báo màn hình xanh Windows SmartScreen:** Do bản v1.0.1 chưa có chứng chỉ ký số trả phí, Windows có thể hiện bảng *"Windows protected your PC"* ở lần cài đầu tiên. Bạn nhấn **More info** (*Thông tin thêm*) › **Run anyway** (*Vẫn chạy*) để tiếp tục cài (bộ cài đã quét sạch **0/57** trên [VirusTotal](https://www.virustotal.com/gui/file/3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6), khớp đúng mã SHA-256 ở trên).
 
 ## Bản quyền
 
