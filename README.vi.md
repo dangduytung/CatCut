@@ -43,7 +43,7 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 - 🎙️ **Nhân bản giọng nói.** Tạo giọng đọc ngay trên máy từ một đoạn mẫu ngắn, tích hợp lọc nhiễu và tự nhận diện lời thoại.
 - 💬 **Phụ đề tự động.** Tạo phụ đề ngoại tuyến khớp từng từ ngay trên máy kèm nhiều mẫu chữ động có sẵn.
 - 🔍 **Tìm kiếm Footage.** Xem biểu đồ đoạn được tua lại nhiều nhất, cắt hàng loạt đúng cảnh cần dùng mà không cần tải cả video rồi đưa thẳng vào dự án.
-- 📤 **Xuất video tới 4K 60fps.** Tự giữ nguyên các đoạn không chỉnh sửa để xuất cực nhanh không giảm chất lượng, kèm xuất ảnh tĩnh độ phân giải gốc.
+- 📤 **Xuất video tới 4K 60fps.** Hỗ trợ tăng tốc phần cứng cho tốc độ xuất nhanh và sắc nét, kèm xuất ảnh tĩnh độ phân giải gốc.
 - 🌐 **Đa ngôn ngữ.** Hỗ trợ sẵn Tiếng Anh & Tiếng Việt, chuyển đổi ngay trong Cài đặt — nhiều ngôn ngữ khác sắp ra mắt.
 
 <br />
@@ -100,7 +100,7 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 | **Ổ cứng trống** | Khoảng 500 MB | Ổ SSD (khoảng 2 GB nếu tải thêm mô hình AI ngoại tuyến) |
 
 > [!TIP]
-> **Tối ưu sẵn cho máy yếu:** Trên máy RAM 4 GB, CatCut tự động chuyển sang chế độ xuất tiết kiệm bộ nhớ, tạm ngắt các luồng giải mã ở trình dựng khi đang xuất file để dồn tài nguyên cho việc xuất video, và hỗ trợ bật **chế độ xem nhẹ (Proxy)** chỉ với một cú nhấp để kéo thanh thời gian mượt hơn.
+> **Mẹo cho máy cấu hình nhẹ:** Bật **chế độ xem nhẹ (Proxy)** chỉ với một cú nhấp khi dựng các tệp nặng hoặc 4K để kéo thanh thời gian mượt hơn.
 
 ## Tải về
 

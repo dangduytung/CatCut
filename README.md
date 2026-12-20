@@ -43,7 +43,7 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - 🎙️ **Voice cloning.** Clone any voice locally from a short audio sample, with built-in noise cleanup and automatic transcription.
 - 💬 **Auto-captions.** Generate word-synced captions offline on your PC with ready-to-use animated text styles.
 - 🔍 **Footage Finder.** Spot the most-replayed moments, batch-cut only the clips you need without downloading the full video, and send them straight into your project.
-- 📤 **Export up to 4K 60fps.** Copies untouched segments without re-encoding for faster renders, plus full-resolution still-frame capture.
+- 📤 **Export up to 4K 60fps.** Hardware-accelerated rendering for fast, sharp exports, plus full-resolution still-frame capture.
 - 🌐 **Multi-language.** English & Vietnamese ready out of the box, switchable anytime in Settings — more languages coming soon.
 
 <br />
@@ -100,7 +100,7 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 | **Storage** | ~500 MB free | SSD (~2 GB free if downloading offline AI models) |
 
 > [!TIP]
-> **Built-in low-RAM optimizations:** On 4 GB RAM machines, CatCut automatically switches export to low-memory mode, pauses background editor decoders while rendering to free up RAM, and offers one-click **Proxy mode** for smooth timeline scrubbing.
+> **Tip for low-spec PCs:** Turn on one-click **Proxy mode** when editing heavy or 4K footage for smoother timeline scrubbing.
 
 ## Download
 
