@@ -108,10 +108,11 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.0.exe` · `129.08 MB`).
 
 - **SHA-256:** `02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34`
+- **VirusTotal:** ✅ [**0 / 63 clean — View full scan report**](https://www.virustotal.com/gui/file/02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34)
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Windows SmartScreen:** Because v1.0.0 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (you can verify the SHA-256 above or scan the installer on [VirusTotal](https://www.virustotal.com/) anytime).
+> **Windows SmartScreen:** Because v1.0.0 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified **0/63 clean** on [VirusTotal](https://www.virustotal.com/gui/file/02feab8b71a691e4ef8af4c22cf916736d5262a9a5363e860d4b4392861d5d34) with matching SHA-256 above).
 
 ## License
 
