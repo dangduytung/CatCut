@@ -31,8 +31,8 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 
 - 🚫 **Không watermark. Không quảng cáo.** Miễn phí sử dụng, xuất video sạch sẽ.
 - 🔒 **100% cục bộ.** Dự án, video và các mô hình AI ngoại tuyến đều lưu và xử lý ngay trên ổ cứng của bạn.
-- 🛟 **Chạy mượt từ RAM 4 GB.** Hoạt động tốt trên laptop không cần card rời, có sẵn chế độ xem nhẹ (Proxy) và tăng tốc trên Intel / NVIDIA.
-- ✂️ **Cắt ghép đa lớp.** Kéo thả, cắt, tỉa, gộp nhóm, tách âm thanh và xếp nhiều lớp video, ảnh, âm thanh, chữ mượt mà — xem trước thế nào xuất ra đúng như vậy.
+- 🛟 **Chạy mượt từ RAM 4 GB.** Hoạt động tốt trên laptop không cần card rời, có sẵn chế độ xem nhẹ (Proxy tự động cho cả video 4K & ảnh 4K/8K/16K) và tăng tốc trên Intel / NVIDIA / AMD.
+- ✂️ **Cắt ghép đa lớp 120 FPS.** Kéo thả, cắt, tỉa, gộp nhóm, tách âm thanh và xếp nhiều lớp video, ảnh, âm thanh, chữ mượt mà — xem trước thế nào xuất ra đúng như vậy.
 - ✨ **Hơn 700 hiệu ứng, bộ lọc và chuyển cảnh.** Gồm hiệu ứng video, bộ lọc màu, chuyển cảnh, nhãn dán và âm thanh — xem thử trực tiếp trước khi chọn.
 - 🌀 **Hoạt ảnh Vào, Ra & Kết hợp.** Cho video, ảnh, chữ và nhãn dán — di chuột xem trước ngay trên từng thẻ.
 - 🎞️ **Keyframe.** Tạo chuyển động mượt theo mốc thời gian cho vị trí, thu phóng, xoay, độ mờ và âm lượng.
@@ -43,7 +43,8 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 - 🎙️ **Nhân bản giọng nói.** Tạo giọng đọc ngay trên máy từ một đoạn mẫu ngắn, tích hợp lọc nhiễu và tự nhận diện lời thoại.
 - 💬 **Phụ đề tự động.** Tạo phụ đề ngoại tuyến khớp từng từ ngay trên máy kèm nhiều mẫu chữ động có sẵn.
 - 🔍 **Tìm kiếm Footage.** Xem biểu đồ đoạn được tua lại nhiều nhất, cắt hàng loạt đúng cảnh cần dùng mà không cần tải cả video rồi đưa thẳng vào dự án.
-- 📤 **Xuất video tới 4K 60fps.** Hỗ trợ tăng tốc phần cứng cho tốc độ xuất nhanh và sắc nét, kèm xuất ảnh tĩnh độ phân giải gốc.
+- 📤 **Xuất video tới 4K 60fps.** Hỗ trợ tăng tốc phần cứng (`MP4`, `MOV`, `WebM` kèm Bitrate tùy chỉnh) cho tốc độ xuất nhanh và sắc nét, kèm xuất ảnh tĩnh độ phân giải gốc.
+- 🔄 **Cập nhật OTA ngầm 1 chạm.** Từ bản `v1.0.2` trở đi, các bản cập nhật sau tự tải và áp dụng ngay trong ứng dụng mà không cần chạy lại bộ cài `.exe`.
 - 🌐 **Đa ngôn ngữ.** Hỗ trợ sẵn Tiếng Anh & Tiếng Việt, chuyển đổi ngay trong Cài đặt — nhiều ngôn ngữ khác sắp ra mắt.
 
 <br />
@@ -105,14 +106,14 @@ Mọi thứ chạy ngay trên ổ cứng của bạn. Cài xong, kéo thả vide
 
 ## Tải về
 
-Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.1.exe` · `129.09 MB`).
+Tải bộ cài chính thức cho Windows 10/11 (64-bit) tại [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.2.exe` · `129.11 MB`).
 
-- **Mã kiểm tra SHA-256:** `3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6`
-- **Kiểm tra VirusTotal:** ✅ [**0 / 57 an toàn — Xem kết quả quét trực tiếp**](https://www.virustotal.com/gui/file/3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6)
+- **Mã kiểm tra SHA-256:** `526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9`
+- **Kiểm tra VirusTotal:** ✅ [**Xem kết quả quét trực tiếp**](https://www.virustotal.com/gui/file/526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9)
 - **Nền tảng:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Cảnh báo màn hình xanh Windows SmartScreen:** Do bản v1.0.1 chưa có chứng chỉ ký số trả phí, Windows có thể hiện bảng *"Windows protected your PC"* ở lần cài đầu tiên. Bạn nhấn **More info** (*Thông tin thêm*) › **Run anyway** (*Vẫn chạy*) để tiếp tục cài (bộ cài đã quét sạch **0/57** trên [VirusTotal](https://www.virustotal.com/gui/file/3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6), khớp đúng mã SHA-256 ở trên).
+> **Cảnh báo màn hình xanh Windows SmartScreen:** Do bản v1.0.2 chưa có chứng chỉ ký số trả phí, Windows có thể hiện bảng *"Windows protected your PC"* ở lần cài đầu tiên. Bạn nhấn **More info** (*Thông tin thêm*) › **Run anyway** (*Vẫn chạy*) để tiếp tục cài (bộ cài đã quét trực tiếp trên [VirusTotal](https://www.virustotal.com/gui/file/526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9), khớp đúng mã SHA-256 ở trên).
 
 ## Bản quyền
 

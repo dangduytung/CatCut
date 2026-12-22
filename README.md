@@ -31,8 +31,8 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 - 🚫 **No watermarks. No ads.** Free to use with clean exports.
 - 🔒 **100% local.** Projects, media, and offline AI models stay right on your disk.
-- 🛟 **Runs from 4 GB RAM.** Built for everyday laptops without a dedicated GPU, with built-in Proxy mode and Intel / NVIDIA hardware acceleration.
-- ✂️ **Multi-track editing.** Drag and drop, cut, trim, group clips, extract audio, and layer video, images, audio, and text smoothly — what you preview is what you export.
+- 🛟 **Runs from 4 GB RAM.** Built for everyday laptops without a dedicated GPU, with built-in Proxy mode (for both 4K videos & 4K/8K/16K images) and Intel / NVIDIA / AMD hardware acceleration.
+- ✂️ **Multi-track editing.** Drag and drop, cut, trim, group clips, extract audio, and layer video, images, audio, and text smoothly at 120 FPS — what you preview is what you export.
 - ✨ **700+ effects, filters, and transitions.** Video effects, color filters, transitions, stickers, and sound effects — all previewed live before you pick.
 - 🌀 **In, Out & Combo animations.** For video clips, images, titles, and stickers — preview every animation right on its card.
 - 🎞️ **Keyframes.** Animate position, scale, rotation, opacity, and volume smoothly over time.
@@ -43,7 +43,8 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 - 🎙️ **Voice cloning.** Clone any voice locally from a short audio sample, with built-in noise cleanup and automatic transcription.
 - 💬 **Auto-captions.** Generate word-synced captions offline on your PC with ready-to-use animated text styles.
 - 🔍 **Footage Finder.** Spot the most-replayed moments, batch-cut only the clips you need without downloading the full video, and send them straight into your project.
-- 📤 **Export up to 4K 60fps.** Hardware-accelerated rendering for fast, sharp exports, plus full-resolution still-frame capture.
+- 📤 **Export up to 4K 60fps.** Hardware-accelerated rendering (`MP4`, `MOV`, `WebM` with custom bitrate support) for fast, sharp exports, plus full-resolution still-frame capture.
+- 🔄 **Silent 1-click OTA updates.** Starting from `v1.0.2`, updates download and apply seamlessly in-app without re-running an installer.
 - 🌐 **Multi-language.** English & Vietnamese ready out of the box, switchable anytime in Settings — more languages coming soon.
 
 <br />
@@ -105,14 +106,14 @@ Everything runs directly on your PC. Install it, drop in your clips, and start e
 
 ## Download
 
-Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.1.exe` · `129.09 MB`).
+Download the official Windows 10/11 (64-bit) installer from [**GitHub Releases**](../../releases/latest) (`CatCut-Setup-1.0.2.exe` · `129.11 MB`).
 
-- **SHA-256:** `3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6`
-- **VirusTotal:** ✅ [**0 / 57 clean — View full scan report**](https://www.virustotal.com/gui/file/3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6)
+- **SHA-256:** `526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9`
+- **VirusTotal:** ✅ [**View full scan report**](https://www.virustotal.com/gui/file/526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9)
 - **Platform:** ✅ **Windows** (64-bit)
 
 > [!NOTE]
-> **Windows SmartScreen:** Because v1.0.1 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified **0/57 clean** on [VirusTotal](https://www.virustotal.com/gui/file/3245bf7ddda8a0063aecfc73e5e305c0ade9118eee2b9226adfbac47f51530b6) with matching SHA-256 above).
+> **Windows SmartScreen:** Because v1.0.2 is not yet signed with a paid code-signing certificate, Windows may show a blue *"Windows protected your PC"* screen on first run. Click **More info** › **Run anyway** to install (verified on [VirusTotal](https://www.virustotal.com/gui/file/526f1123b3e6b13a0b99729f3214cd61ff074dcf2c2314fb427ebcc6dae08ef9) with matching SHA-256 above).
 
 ## License
 
